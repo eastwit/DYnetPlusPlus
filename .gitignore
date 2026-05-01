@@ -1,2 +1,8 @@
 # Ignore PDF documents under files/
 files/*.pdf
+
+# Ignore model weights
+*.pth
+
+# Ignore model checkpoints
+*.pt
