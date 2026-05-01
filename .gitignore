@@ -1,0 +1,2 @@
+# Ignore PDF documents under files/
+files/*.pdf
